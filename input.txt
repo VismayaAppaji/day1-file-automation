@@ -1,0 +1,2 @@
+automation is powerful
+python makes it easy
